@@ -1,0 +1,41 @@
+POLYANICS ROOT CAUSE ANALYSIS REPORT
+REPORT ID: RCA-2025-02
+Date: February 8, 2025
+Lead: Dave Corey (Maintenance)
+Equipment: Slitter 1
+Customer: Avery Dennison
+
+1. ISSUE SUMMARY
+Avery Dennison returned 200 linear feet of 3.0mil Label Stock / HM-22 PSA due to poor edge quality. Specifically, the customer reported "feathering" and "fraying" on the edges of the 2.0-inch wide slit rolls. These defects caused the labels to jam in the customer's high-speed applicator, leading to four hours of downtime at their facility.
+
+2. INVESTIGATION
+Maintenance technician Dave Corey inspected Slitter 1, focusing on the knife configuration used for the Avery order. The setup utilized a circular "score" knife system.
+
+Findings:
+- The top knife on Station 3 (which handles the 2.0" cut position) was examined under 10× magnification.
+- A distinct score line and microscopic chipping were visible on the blade circumference.
+- The knife edge radius was measured at 0.012 inches, which is more than double the maximum allowable specification of 0.005 inches.
+- Station 3 is the most frequently used position on the slitter and experiences the highest cumulative linear footage.
+
+3. ROOT CAUSE ANALYSIS
+Why was the edge quality poor?
+- The blade at Station 3 was dull and chipped, causing a tearing action rather than a clean shear cut.
+
+Why was the blade dull?
+- The blade had exceeded its service life. According to SOP-11, blades must be rotated or replaced every 400,000 linear feet. A review of the maintenance logs showed that the Station 3 knife had processed 617,000 feet since its last recorded service.
+
+Why was the service interval missed?
+- The rotation log for Slitter 1 was a paper-based system kept at the operator station. During a complex crew change week in late January 2025, the log was not updated, and the oncoming shift assumed the blades were fresh.
+
+4. CORRECTIVE ACTIONS
+- IMMEDIATE: The blade on Station 3 was replaced with a new precision-ground carbide knife. All other stations were also rotated to ensure consistency.
+- SYSTEMIC: We are migrating the knife rotation tracking from paper logs to the Forge Requisitions digital platform. This system will track linear footage automatically based on job completion data.
+- ALERTING: The new digital system has been configured to trigger a "Maintenance Required" alert at 380,000 feet (representing a 5% safety margin). The slitter will be locked out from new jobs if a mandatory rotation is overdue by more than 10,000 feet.
+- VERIFICATION: Three test rolls of 3.0mil material were run at the 2.0" width setting. Edge quality was verified via microscope and confirmed to be within the ≤0.005" radius spec.
+
+5. FINAL DISPOSITION
+The Avery Dennison order was re-run on February 9, 2024, and passed all edge quality inspections. The re-run material has been shipped. Avery Dennison has been provided with a copy of this RCA to demonstrate our transition to digital maintenance tracking.
+
+Dave Corey
+Maintenance Supervisor
+Polyonics, Inc.

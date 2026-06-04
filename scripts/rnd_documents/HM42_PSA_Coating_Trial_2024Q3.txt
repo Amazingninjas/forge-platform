@@ -1,0 +1,58 @@
+POLYANICS SPECIALTY COATED FILMS & TAPES
+R&D TRIAL REPORT: HM-42 PSA COATING ON 2.0MIL PET
+Report ID: HM42-2024-Q3-T1
+Date: August 14, 2024
+
+1. EXECUTIVE SUMMARY
+The purpose of this trial was to qualify the HM-42 pressure-sensitive adhesive (PSA) for use on a 2.0mil PET substrate across three specific coat weight targets. The HM-42 is a high-performance acrylic-based adhesive designed for industrial bonding applications requiring high shear strength and temperature resistance. The trial was conducted on Coater 1 to establish baseline performance metrics and process windows for production.
+
+Lead Researcher: Dr. Sarah Keller (R&D)
+Witnessed by: Tom Vance (Quality Control)
+
+2. OBJECTIVES
+- Evaluate HM-42 adhesive performance at coat weight targets: 25, 30, and 35 g/m².
+- Determine the optimal line speed and oven temperature profile for solvent evaporation and adhesive crosslinking.
+- Assess the mechanical properties (peel, loop tack, shear) against Polyonics internal specifications.
+
+3. PROCESS PARAMETERS
+Equipment: Coater 1
+Substrate: 2.0mil PET (Polyester) Film, 12" master roll width
+Adhesive: HM-42 Solvent-Based Acrylic PSA
+Line Speed: 18 ft/min (nominal)
+Web Tension: 0.8 lbs/in
+Oven Configuration (3 Zones):
+- Zone 1: 150°F (Solvent flash-off)
+- Zone 2: 175°F (Initial drying)
+- Zone 3: 200°F (Final cure/crosslinking)
+Metering: Slot Die with precision shim adjustment
+
+4. TRIAL RESULTS
+The trial runs were successful in achieving the target coat weights with high precision (+/- 0.5 g/m²). Testing was performed 24 hours post-coating to allow for adhesive stabilization.
+
+Table 1: Physical Property Testing Results
+| Coat Weight (g/m²) | Peel (oz/in) | Loop Tack (oz/in²) | Shear (min) | Result |
+|--------------------|--------------|--------------------|-------------|--------|
+| Target: 25         | 42           | 68                 | 10,200      | PASS   |
+| Target: 30         | 51           | 79                 | 9,800       | PASS   |
+| Target: 35         | 58           | 84                 | 8,100       | FAIL   |
+
+Specifications:
+- Peel Adhesion (180°): 40 oz/in minimum
+- Loop Tack: 60 oz/in² minimum
+- Static Shear (1/2" x 1/2" x 1000g): 9,000 minutes minimum
+
+5. DATA ANALYSIS AND DISCUSSION
+At the 25 g/m² and 30 g/m² targets, all physical properties exceeded the minimum requirements. The 30 g/m² weight provided a significant increase in peel and loop tack without a substantial loss in shear stability.
+
+However, at the 35 g/m² target, we observed a notable drop in static shear performance. The 8,100-minute result is below the 9,000-minute threshold required for this product class. The failure mode was cohesive, indicating that at higher coat weights, the internal strength of the adhesive layer is compromised relative to its thickness. The peel strength of 58 oz/in was also considered borderline for this specific application, as the bond was approaching the tensile strength limits of the 2.0mil PET carrier in certain test iterations.
+
+6. CONCLUSION
+Based on the results, the HM-42 adhesive is qualified for production on 2.0mil PET at a nominal coat weight of 30 g/m² with a tolerance of ±2 g/m². The 25 g/m² setting is also acceptable for light-duty applications. The 35 g/m² setting is rejected for standard production due to shear failure.
+
+7. RECOMMENDATIONS
+- Proceed with production qualification at 30 g/m².
+- Establish a shelf life of 12 months when stored at 72°F and 50% relative humidity.
+- Sign-off procedure: Dr. Sarah Keller to issue final formulation specs to Manufacturing; Tom Vance to update QC inspection templates for Coater 1.
+
+8. APPENDICES
+[Raw data logs for oven temperature stability and web tension charts are attached to the physical copy of this report in the R&D Archive.]

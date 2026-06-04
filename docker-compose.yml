@@ -1,0 +1,59 @@
+services:
+  backend:
+    build: ./backend
+    restart: always
+    ports:
+      - "8080:8000"
+    env_file: .env
+    volumes:
+      - ./data:/data
+    depends_on:
+      - chromadb
+      - ollama
+    networks:
+      - forge-net
+
+  frontend:
+    build: ./frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - forge-net
+
+  chromadb:
+    image: chromadb/chroma:latest
+    restart: always
+    # Internal port only, not published to host
+    expose:
+      - "8001"
+    volumes:
+      - ./data/chroma:/chroma/chroma
+    environment:
+      - ANONYMIZED_TELEMETRY=false
+      - IS_PERSISTENT=true
+    networks:
+      - forge-net
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: always
+    ports:
+      - "11435:11434"
+    volumes:
+      - ./data/ollama:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    networks:
+      - forge-net
+
+networks:
+  forge-net:
+    driver: bridge

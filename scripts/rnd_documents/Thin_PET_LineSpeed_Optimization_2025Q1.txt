@@ -1,0 +1,49 @@
+POLYONICS PROCESS ENGINEERING REPORT
+THIN PET SUBSTRATE: LINE SPEED OPTIMIZATION TRIAL
+Report ID: PET-LS-2025-Q1-04
+Date: February 12, 2025
+
+1. BACKGROUND AND OBJECTIVE
+Current production for 1.5mil PET (polyethylene terephthalate) film is capped at 14 ft/min on Coater 2 due to historical concerns regarding web stability and wrinkling. As demand for thin-gauge electronic components increases, Process Engineering was tasked with qualifying higher line speeds to improve throughput without compromising product quality. 1.5mil PET is significantly more susceptible to thermal deformation and mechanical wrinkling than our standard 2.0mil and 5.0mil offerings.
+
+Lead Engineer: Marcus Webb (Process Engineering)
+Primary Equipment: Coater 2
+
+2. TRIAL METHODOLOGY
+The trial tested four discrete line speeds: 14 ft/min (baseline), 16 ft/min, 18 ft/min, and 20 ft/min. For each speed, we monitored web tension, edge guide accuracy, and oven-induced curl. The target was to reach a minimum of 20 ft/min while maintaining a "Grade A" wrinkle-free surface finish.
+
+3. KEY FINDINGS
+The following observations were recorded during the incremental speed increases:
+
+- 14 ft/min (Baseline): Web stability excellent at 1.0 lbs/in tension. Standard oven profile (150/175/200°F) resulted in 0% rejects.
+- 16 ft/min: Moderate success. Slight edge vibration noticed. No adjustment to tension required, but oven Zone 1 heat-up time was insufficient, leading to slightly lower peel values.
+- 18 ft/min: Significant wrinkling occurred at the baseline 1.0 lbs/in tension. Through iteration, it was discovered that web tension must be reduced to 0.65 lbs/in to prevent lateral stress wrinkles. Additionally, edge guide sensitivity had to be increased by 15% to compensate for the faster web movement.
+- 20 ft/min: The web became unstable even at reduced tension. Significant "telescoping" was observed during the take-up phase. The current idler roll configuration on Coater 2 lacks the precision alignment required for this velocity on thin-gauge material.
+
+Oven Temperature Adjustments:
+At 18 ft/min, the rapid entry of the cold web into the 150°F Zone 1 caused immediate thermal shock and edge curl. We successfully mitigated this by dropping Zone 1 to 140°F and extending the heating ramp in Zone 2 and 3.
+
+4. RESULTS SUMMARY
+| Speed (ft/min) | Web Tension (lbs/in) | Quality Result | Notes |
+|----------------|----------------------|----------------|-------|
+| 14             | 1.00                 | PASS           | Current baseline |
+| 16             | 1.00                 | PASS           | Minor dwell time adjustment |
+| 18             | 0.65                 | PASS           | Requires tension/oven changes |
+| 20             | 0.65                 | FAIL           | Idler roll vibration; curl |
+
+5. FINAL RECOMMENDATION
+We have successfully qualified a new production speed of 18 ft/min for 1.5mil PET on Coater 2. This represents a 28% increase in throughput.
+
+Mandatory Process Settings for 18 ft/min:
+- Web Tension: 0.65 lbs/in (do not exceed 0.70 lbs/in)
+- Oven Zone 1: 140°F
+- Oven Zone 2: 170°F
+- Oven Zone 3: 195°F
+- Edge Guide Mode: High Sensitivity
+
+6. NEXT STEPS
+To reach the 20 ft/min target, an upgrade to the idler roll bearings and the installation of a spreader roll before the first oven zone are required. A quote for these upgrades ($14,500) has been requested from our equipment vendor, Web-Tech Systems.
+
+Marcus Webb
+Senior Process Engineer
+Polyonics, Inc.

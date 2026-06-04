@@ -1,0 +1,22 @@
+# Environment
+.env
+*.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/data/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Docker volumes / data
+data/
+
+# DB & uploads
+*.db
+*.sqlite
+uploads/

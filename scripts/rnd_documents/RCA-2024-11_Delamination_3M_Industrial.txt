@@ -1,0 +1,36 @@
+POLYANICS ROOT CAUSE ANALYSIS REPORT
+REPORT ID: RCA-2024-11
+Date: November 22, 2024
+Lead: Dr. Sarah Keller (R&D) and Tom Vance (QC)
+Customer: 3M Industrial
+Product: 5.0mil PSM / Silicone Release Liner
+
+1. PROBLEM DESCRIPTION
+On November 19, 2024, 3M Industrial reported a significant delamination failure during their 72-hour environmental stress test (85°C / 85% Relative Humidity). The failure occurred at the interface between the PSM (Polysulfone) substrate and the silicone release liner. Of the 50 test coupons evaluated by 3M, 18 showed complete or partial adhesive transfer to the liner, representing a 36% failure rate. This is a critical defect as it prevents the label from being properly applied in the customer’s automated assembly line.
+
+2. INVESTIGATION AND ANALYSIS
+Polyonics retrieved the retained samples (Master Rolls #1092-1095) from the production run on October 31, 2024. Initial peel testing on these retains yielded values between 19 and 22 oz/in, which is significantly below the minimum specification of 28 oz/in for this product.
+
+A review of the machine logs for Laminator 1 revealed the following:
+- On October 31, the Zone 2 heater controller on Laminator 1 experienced a series of PID loop faults.
+- Between 14:30 and 16:45, the actual temperature in Zone 2 fluctuated between 160°F and 185°F, despite a setpoint of 210°F.
+- The logs show that the operator attempted to manually override the heater, but the controller failed to maintain the required thermal load for the 5.0mil thick substrate.
+- Approximately 4 master rolls were produced during this 2.25-hour window.
+
+3. ROOT CAUSE
+The primary root cause was a hardware failure of the Zone 2 heater controller (PID unit) on Laminator 1. The under-temperature condition during the lamination process resulted in insufficient adhesive "wet-out" on the PSM substrate. Without the correct thermal energy, the adhesive did not achieve a proper chemical bond with the substrate, leading to premature delamination when exposed to the high temperature and humidity of the environmental test.
+
+4. CORRECTIVE ACTIONS
+- HARDWARE: The faulty Zone 2 heater controller was replaced on November 18, 2024. The new unit has been calibrated and stress-tested at 250°F.
+- MONITORING: We have implemented an automated "Line Stop" protocol. If any laminator heater zone drops more than 10°F below its setpoint for more than 60 seconds, the line will automatically decelerate to zero and trigger an audible alarm.
+- QUALITY CONTROL: For the next 30 days, 100% of all laminator output will undergo a "Quick Peel" verification test at the beginning, middle, and end of every master roll to ensure bond integrity.
+- TRAINING: Operators have been re-trained on the importance of halting production immediately during heater fluctuations, regardless of manual override capabilities.
+
+5. CUSTOMER DISPOSITION
+3M Industrial was notified of the root cause and the corrective actions taken. Polyonics issued a full Credit Memo for the defective material. Replacement rolls, produced under the new monitoring protocols, were shipped via expedited freight on November 25, 2024. 3M has reviewed and formally accepted the Corrective Action Report (CAR).
+
+Dr. Sarah Keller
+Director of R&D
+
+Tom Vance
+Quality Control Manager

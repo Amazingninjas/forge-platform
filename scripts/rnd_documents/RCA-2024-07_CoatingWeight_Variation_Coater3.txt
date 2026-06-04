@@ -1,0 +1,47 @@
+POLYANICS ROOT CAUSE ANALYSIS REPORT
+REPORT ID: RCA-2024-07
+Date: July 15, 2024
+Lead: Tom Vance (QC Manager)
+Equipment: Coater 3
+Customer Impact: Brady Corporation
+
+1. PROBLEM STATEMENT
+During a routine quality control check on July 14, 2024, significant coat weight variation was detected on production line Coater 3. The job in progress was a 4.0mil Thermal Transfer PET film with HM-42 PSA, intended for Brady Corporation. The target coat weight for this specification is 30.0 g/m² with a strict tolerance of ±2.0 g/m². QC measurements from three consecutive master rolls showed 27.3 g/m², 34.8 g/m², and 29.1 g/m², representing a total variation of 7.5 g/m², which is significantly outside the allowable range.
+
+2. ROOT CAUSE INVESTIGATION (5-WHY METHODOLOGY)
+The investigation team performed a deep dive into the metering system of Coater 3.
+
+Why was the coat weight varying?
+- The nip pressure between the metering bar and the substrate was inconsistent across the web.
+
+Why was the nip pressure inconsistent?
+- Physical inspection of the metering assembly revealed a visible wear pattern on metering bar #3.
+
+Why was there a wear pattern?
+- A micrometer measurement confirmed that metering bar #3 had 0.08mm of circumferential wear specifically at the 6-inch mark (center-web). This wear caused a gap that allowed excess adhesive to pass through at that specific location while starving other areas.
+
+Why was the bar worn beyond spec?
+- The bar had been in service for 97 days, exceeding its recommended usage limit.
+
+Why was the bar in service past its limit?
+- The standard Preventive Maintenance (PM) interval for metering bars on Coater 3 was set at 90 days. However, no PM alert was triggered in the legacy tracking system, and the scheduled inspection was missed during the July 4th holiday shutdown.
+
+3. CONTRIBUTING FACTORS
+- Metering bar inspection interval was set to 90 days, which may be too long for high-solids adhesives like HM-42.
+- The lack of a digital, automated alert for PM tasks allowed the service date to pass unnoticed.
+- Manual micrometer checks of the bar were not part of the pre-run checklist.
+
+4. CORRECTIVE ACTIONS
+- IMMEDIATE: Metering bar #3 was pulled from service and replaced with a new, certified bar.
+- SYSTEMIC: The PM interval for all metering bars on Coater 3 has been reduced from 90 days to 60 days to provide a safer margin of error.
+- PROCESS: A mandatory metering bar physical inspection (checking for wear/scratches) has been added to the "Pre-Run Machine Setup" checklist for all shifts.
+- DIGITAL: The maintenance team has migrated all PM schedules into the Forge digital dashboard, which now requires a supervisor sign-off to clear a "Required Maintenance" flag before the coater can be energized.
+
+5. VERIFICATION AND DISPOSITION
+Five master rolls were produced immediately following the bar replacement. QC measurements for these rolls were: 30.1, 29.8, 30.4, 29.7, and 30.2 g/m². All values are within the ±1.8 g/m² internal quality guardband.
+
+The three non-conforming rolls from the Brady Corporation order have been quarantined and marked for scrap. The order re-run was approved and successfully completed on July 16, 2024.
+
+Tom Vance
+Quality Control Manager
+Polyonics, Inc.

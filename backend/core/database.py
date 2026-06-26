@@ -444,13 +444,13 @@ def seed_machines():
             return
 
         machines = [
-            Machine(name='Coater 1', type=MachineType.COATER, feet_per_min=75.0, max_width_inches=24.0, notes='Primary PSM coater, solvent-based'),
-            Machine(name='Coater 2', type=MachineType.COATER, feet_per_min=80.0, max_width_inches=24.0, notes='Hot-melt coater'),
-            Machine(name='Coater 3', type=MachineType.COATER, feet_per_min=85.0, max_width_inches=24.0, notes='High-speed PSM coater, pending bearing inspection'),
-            Machine(name='Laminator 1', type=MachineType.LAMINATOR, feet_per_min=100.0, max_width_inches=24.0, notes='Primary liner laminator'),
-            Machine(name='Laminator 2', type=MachineType.LAMINATOR, feet_per_min=95.0, max_width_inches=24.0, notes='Secondary laminator, static bar replaced recently'),
-            Machine(name='Slitter 1', type=MachineType.SLITTER, feet_per_min=220.0, max_width_inches=24.0, notes='Primary slitter, 1.75" minimum cut width'),
-            Machine(name='Slitter 2', type=MachineType.SLITTER, feet_per_min=200.0, max_width_inches=24.0, notes='Laminate-to-liner slitter'),
+            Machine(name='Coater 1', type=MachineType.COATER, feet_per_min=70.0, max_width_inches=30.0, notes='Solvent-based coating line'),
+            Machine(name='Coater 2', type=MachineType.COATER, feet_per_min=90.0, max_width_inches=30.0, notes='Hot-melt coating line'),
+            Machine(name='Coater 3', type=MachineType.COATER, feet_per_min=110.0, max_width_inches=30.0, notes='High-speed coating line'),
+            Machine(name='Laminator 1', type=MachineType.LAMINATOR, feet_per_min=120.0, max_width_inches=30.0, notes='Primary laminating line'),
+            Machine(name='Laminator 2', type=MachineType.LAMINATOR, feet_per_min=105.0, max_width_inches=30.0, notes='Secondary laminating line'),
+            Machine(name='Slitter 1', type=MachineType.SLITTER, feet_per_min=250.0, max_width_inches=30.0, notes='Primary slitter'),
+            Machine(name='Slitter 2', type=MachineType.SLITTER, feet_per_min=230.0, max_width_inches=30.0, notes='Laminate-to-liner slitter'),
         ]
 
         session.add_all(machines)

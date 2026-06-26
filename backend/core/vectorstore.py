@@ -17,7 +17,7 @@ class VectorStore:
     def init_collections(self):
         client = self._get_client()
         cosine = {"hnsw:space": "cosine"}
-        for name in ("rnd_documents", "knowledge_base", "requisitions", "scheduler_context"):
+        for name in ("rnd_documents", "knowledge_base", "requisitions"):
             existing = next((c for c in client.list_collections() if c.name == name), None)
             if existing and existing.metadata != cosine:
                 client.delete_collection(name)

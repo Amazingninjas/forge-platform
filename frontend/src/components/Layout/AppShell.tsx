@@ -27,7 +27,6 @@ const AppShell: React.FC = () => {
     { to: '/scheduler', icon: <Calendar className="w-5 h-5" />, label: 'Scheduler' },
     { to: '/rnd', icon: <Search className="w-5 h-5" />, label: 'R&D Search' },
     { to: '/knowledge', icon: <BookOpen className="w-5 h-5" />, label: 'Knowledge Hub' },
-    { to: '/scheduler-kb', icon: <Database className="w-5 h-5" />, label: 'Scheduler KB' },
     { to: '/requisitions', icon: <ClipboardList className="w-5 h-5" />, label: 'Requisitions' },
   ]
 

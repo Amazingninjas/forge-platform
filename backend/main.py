@@ -10,7 +10,6 @@ from modules.scheduler.router import router as scheduler_router
 from modules.rnd.router import router as rnd_router
 from modules.knowledge.router import router as knowledge_router
 from modules.requisitions.router import router as requisitions_router
-from modules.scheduler_kb.router import router as scheduler_kb_router
 import os
 from contextlib import asynccontextmanager
 
@@ -21,7 +20,6 @@ async def lifespan(app: FastAPI):
     # Startup logic
     # Import model here to ensure it is registered for table creation
     from models.requisition import Requisition
-    from models.scheduler_kb import SchedulerMaterial, CoatingRule, SchedulerKBSession
     create_db_and_tables()
     seed_admin()
     seed_requisitions()
@@ -58,7 +56,6 @@ app.include_router(scheduler_router)
 app.include_router(rnd_router)
 app.include_router(knowledge_router)
 app.include_router(requisitions_router)
-app.include_router(scheduler_kb_router)
 
 @app.get("/health")
 async def health_check():
